@@ -4,7 +4,8 @@ This **glossary** lists commonly used terms and their definitions.
 #### Proper Alignment
 
 An alignment is called *proper* iff it starts and ends at a read boundary. In other words, given alignment begin `b_A`, end `e_A` and length `l_A` on read A and `b_B`, `e_B` and `l_B`, respectively, an alignment is called *proper* iff
-![(b_A = 0 or b_B = 0) and (e_A = l_A or e_B = l_B)](https://latex.codecogs.com/png.download?%28b_A%20%3D%200%20%5Cvee%20b_B%20%3D%200%29%20%5Cwedge%20%28e_A%20%3D%20l_A%20%5Cvee%20e_B%20%3D%20l_B%29)
+
+![(b_A = 0 or b_B = 0) and (e_A = l_A or e_B = l_B)](https://user-images.githubusercontent.com/1200170/40670921-c29ea51e-636a-11e8-8327-4ba669734941.png)
 
 #### Read(s)
 
