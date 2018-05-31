@@ -15,5 +15,9 @@ The *reads* are a set of (short) DNA sequences given as an input to this algorit
 
 The *reference* an assembly of DNA sequences given as an input to this algorithm. The anticipated use case is to provide an assembly based on 2nd generation short reads. Nevertheless, other means of acquisition are equally possible. The DNA sequence should have a relatively good quality, ie. an error rate below 5 % per base pair[^1].
 
+#### Transposable Elements, TE
 
-[^1]: reference need; is this value sensible?
+A *transposable element* – in this context – is a sequence that is repeated in more then one loci throughout the reference (see [wikipedia](https://en.wikipedia.org/wiki/Transposable_element) for more general information).
+
+
+[^1]: reference needed; is this value sensible?
